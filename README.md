@@ -2,6 +2,15 @@
 
 # SolarEdge Optimizers Card
 
+> [!IMPORTANT]
+> **This card has moved.** It now comes with the
+> [SolarEdge Optimizers](https://github.com/SharperThanThou/SolarEdge-Optimizers)
+> integration, version 0.3.0 or later, and this repository is archived.
+>
+> To switch, update the integration and restart Home Assistant, then remove
+> this card in HACS and reload your browser. Your dashboards stay as they are.
+> See [Moving from the separate card](https://github.com/SharperThanThou/SolarEdge-Optimizers/blob/main/docs/card.md#moving-from-the-separate-card).
+
 A Home Assistant dashboard card for the
 [SolarEdge Optimizers](https://github.com/SharperThanThou/SolarEdge-Optimizers)
 integration. It shows every optimizer on your site at once:
